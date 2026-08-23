@@ -4,6 +4,7 @@
 [Entenda a classificação das armas de fogo!](https://www.youtube.com/watch?v=19xnz-hJ-_s) <br>
 [APRENDENDO SOBRE ARMAMENTO E TIRO DE FORMA ON-LINE](https://www.youtube.com/watch?v=R9iZlRhCnUg) <br>
 [G2C .38 TPC: A mais vendida do mundo?](https://www.youtube.com/watch?v=B-2U1GaS8oY) <br>
+[Básico de Armas, munições e tiro](https://www.youtube.com/playlist?list=PLRNEnzNnbBCio2waSDxm6dSHBiWS01edi) <br>
 
 **Conhecimento arma 38**
 

@@ -1,17 +1,24 @@
 **Formação ‐ Prática de armas**
 
-1 - [Curso de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
-2 - [Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
-3 - [Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
-4 - [Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
+1.1 - [Curso de tiro - Módulo 1](https://forcasunidas.com.br/#Cursos) <br>
+1.2 - [Curso de tiro - Módulo 2](https://forcasunidas.com.br/#Cursos) <br>
 
-**Prática arma 38**
+2 - [Curso de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
+3 - [Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
+4 - [Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
 
-????
+5 - [Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
+6 - [Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
+7 - [Defesa do lar e Segurança da Familia](https://www.cttbrasil.com.br/curso-de-pistola/defesa-da-familia) <br>
 
-**Prática Pistola**
+**Avançado Prática arma 38**
 
-????
+[Operador de Revolve](https://www.cttbrasil.com.br/curso-de-revolver/operador-de-revolver) <br>
+
+**Avançado Prática Pistola**
+
+[Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
+[Tático com Pistola](https://www.cttbrasil.com.br/curso-de-pistola/tatico-com-pistola) <br>
 
 **Escolas**
 

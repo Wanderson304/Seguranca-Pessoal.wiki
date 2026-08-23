@@ -1,1 +1,20 @@
-**Formação ‐  Prática de armas**
+**Formação ‐ Prática de armas*
+
+????
+
+**Prática arma 38**
+
+????
+
+**Prática Pistola**
+
+????
+
+**Outros**
+
+????
+
+
+
+
+

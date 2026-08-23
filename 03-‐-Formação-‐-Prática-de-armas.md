@@ -7,6 +7,8 @@
 3 - [Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
 4 - [Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
 
+[[Obs:]] Se associar a um clube de tiro e manter rotina de prática <br>
+
 5 - [Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
 6 - [Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 7 - [Defesa do lar e Segurança da Familia](https://www.cttbrasil.com.br/curso-de-pistola/defesa-da-familia) <br>

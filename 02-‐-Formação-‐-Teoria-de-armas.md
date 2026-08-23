@@ -31,6 +31,7 @@
 
 [Diário do atirador](https://www.youtube.com/diariodoatirador) <br>
 [Escola de tiro](https://forcasunidas.com.br/#Cursos) <br>
+[Escola de tiro](https://www.cttbrasil.com.br/cursos) <br>
 
 
 

@@ -13,3 +13,7 @@ Obs: habilidade em luta corpo a corpo
 **Técnica de imobilização**
 
 ????
+
+**Outros**
+
+????

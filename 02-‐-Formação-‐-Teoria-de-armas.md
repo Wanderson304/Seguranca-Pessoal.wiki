@@ -2,6 +2,7 @@
 
 [O Básico de armas](https://www.youtube.com/watch?v=uEKY9b2Von0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx) <br>
 [Entenda a classificação das armas de fogo!](https://www.youtube.com/watch?v=19xnz-hJ-_s) <br>
+[APRENDENDO SOBRE ARMAMENTO E TIRO DE FORMA ON-LINE](https://www.youtube.com/watch?v=R9iZlRhCnUg) <br>
 [G2C .38 TPC: A mais vendida do mundo?](https://www.youtube.com/watch?v=B-2U1GaS8oY) <br>
 
 **Conhecimento arma 38**
@@ -20,8 +21,9 @@
 
 **Segurança**
 
-????
-
+[Conceitos básicos para operar uma arma com segurança](https://www.youtube.com/watch?v=hxjhPIdZ_Mc) <br>
+[Passagem do Serviço com o Revólver Cal. 38](https://www.youtube.com/shorts/B_Rr4NNhtZI) <br>
+[Procedimento Básico de Segurança com Pistolas!](https://www.youtube.com/shorts/FalyjEkC9yU) <br>
 
 **Outros**
 

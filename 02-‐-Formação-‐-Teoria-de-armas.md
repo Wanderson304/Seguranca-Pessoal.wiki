@@ -1,0 +1,36 @@
+**Formação - Teoria de armas**
+
+[O Básico de armas](https://www.youtube.com/watch?v=uEKY9b2Von0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx) <br>
+[Entenda a classificação das armas de fogo!](https://www.youtube.com/watch?v=19xnz-hJ-_s) <br>
+[G2C .38 TPC: A mais vendida do mundo?](https://www.youtube.com/watch?v=B-2U1GaS8oY) <br>
+
+**Conhecimento arma 38**
+
+[VOCÊ SABE REALMENTE USAR UM REVÓLVER?](https://www.youtube.com/watch?v=Lbf1wuqrPlE) <br>
+[Manuseio e tiro com revólver - aprenda o que é importante com um campeão de tiro!](https://www.youtube.com/watch?v=kXQ1xfV2SiU) <br>
+[Manuseio de revolver 38 para vigilantes](https://www.youtube.com/watch?v=-yGcohn98fw) <br>
+[NOÇÕES BÁSICAS DO REVÓLVER CALIBRE 38 - Parte 1](https://www.youtube.com/watch?v=HLfGU96z4LY) <br>
+[NOÇÕES BÁSICAS DO REVÓLVER CALIBRE 38 - Parte 2](https://www.youtube.com/watch?v=5yVhIHc-viY) <br>
+
+**Conhecimento Pistola**
+
+[OPERADOR DE PISTOLA - NÍVEL 1](https://www.youtube.com/watch?v=ra0wRq9HUZk&t=5s) <br>
+[A PRIMEIRA VEZ COM UMA ARMA DE FOGO - Curso Operador de Pistola N1](https://www.youtube.com/watch?v=oGF5-D6nk5U) <br>
+[CURSO OPERADOR DE PISTOLA | AULA 01: REGRAS DE SEGURANÇA](https://www.youtube.com/watch?v=nYRj-7n5gsY&list=PLgjZPM3hd0u8EPKHWesJ-MOB9w7i5_E-c) <br>
+
+**Segurança**
+
+????
+
+
+**Outros**
+
+[Saiba porque o Porte de Arma para o Vigilante é tão fácil](https://www.youtube.com/watch?v=bolSV4JWVfQ&t=60s) <br>
+
+**Sites e Blogs**
+
+[Diário do atirador](https://www.youtube.com/diariodoatirador) <br>
+[Escola de tiro](https://forcasunidas.com.br/#Cursos) <br>
+
+
+

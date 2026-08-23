@@ -30,8 +30,8 @@
 **Sites e Blogs**
 
 [Diário do atirador](https://www.youtube.com/diariodoatirador) <br>
-[Escola de tiro](https://forcasunidas.com.br/#Cursos) <br>
-[Escola de tiro](https://www.cttbrasil.com.br/cursos) <br>
+[Escola de tiro - Em SP](https://forcasunidas.com.br/#Cursos) <br>
+[Escola de tiro - Em Ribeirão Pires](https://www.cttbrasil.com.br/cursos) <br>
 
 
 

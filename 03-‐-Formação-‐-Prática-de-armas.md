@@ -31,8 +31,9 @@
 
 **Avançado Calibre 12**
 
-8 - [Curso Teórico de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
-9 - [Curso Pratico de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
+1 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
+2 - [Curso Pratico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
+3 - [Curso Pratico Tático com  Espingarda Calibre 12 e Pistola semi-automática ](https://www.cttbrasil.com.br/curso-de-calibre-12/tatico-com-calibre-12-i) <br>
 
 **Escolas**
 

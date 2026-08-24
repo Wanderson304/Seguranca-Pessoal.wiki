@@ -1,5 +1,7 @@
 **Formação - Teoria de armas**
 
+Status: ❌ ⏳ ✔️
+
 [O Básico de armas](https://www.youtube.com/watch?v=uEKY9b2Von0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx) <br>
 [Entenda a classificação das armas de fogo!](https://www.youtube.com/watch?v=19xnz-hJ-_s) <br>
 [APRENDENDO SOBRE ARMAMENTO E TIRO DE FORMA ON-LINE](https://www.youtube.com/watch?v=R9iZlRhCnUg) <br>

@@ -3,6 +3,7 @@
 [Codigo Q I Aprenda Como Utilizar de Forma Correta](
 https://www.youtube.com/watch?v=6ioeeFocRs4) <br>
 [CURSO RADIOCOMUNICAÇÃO](https://www.youtube.com/watch?v=ooxbny71jZE) <br>
+[Curso de Código Q e Convencionais](https://hotmart.com/pt-br/marketplace/produtos/curso-de-codigo-q-e-convencionais/Y77899591G) <br>
 
 **Código Q**
 

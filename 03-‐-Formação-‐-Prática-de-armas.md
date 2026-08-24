@@ -3,7 +3,7 @@
 1 - [Curso prático de tiro - Módulo 1](https://forcasunidas.com.br/#Cursos) <br>
 2 - [Curso prático de tiro - Módulo 2](https://forcasunidas.com.br/#Cursos) <br>
 3 - [Curso Formação de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
-4 - [Curso Teoria de Manutenção de Armas](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
+4 - [Curso Teorico de Manutenção de Armas](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
 5 - [Curso Prático de Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
 3 - [Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 

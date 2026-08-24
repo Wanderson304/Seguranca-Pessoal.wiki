@@ -1,5 +1,7 @@
 **Formação - Defesa pessoal**
 
+Status: ❌ ⏳ ✔️
+
 Obs: habilidade em luta corpo a corpo
 
 01 - [CURSO DE DEFESA PESSOAL](https://www.youtube.com/playlist?list=PL629VQk33wVr_VeQNeXMY05RXVkAIeoSt) <br>

@@ -8,6 +8,7 @@
 5 - [Manutenção de Armas - Prático](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
 6 - [Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
 7 - [Proteção Pessoal e Defesa Residencial](https://www.universidadedotiro.com/courses/personal-protection-home-defense/) <br>
+8 - [Porte Velado – Combate de transporte oculto](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Tradutor&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARAAGAMyCggCEAAYsQMYgAQyCggDEAAYsQMYgAQyCggEEAAYsQMYgAQyCggFEAAYsQMYgAQyBggGEEUYQTIGCAcQBRhA0gEIMTM5OGowajmoAgawAgHxBdGsWj-7NlZP&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
 
 [[Obs:]] Se associar em uma escola de tiros e manter a prática <br>
 

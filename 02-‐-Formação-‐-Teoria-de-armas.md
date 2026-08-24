@@ -14,6 +14,7 @@ Status: ❌ ⏳ ✔️
 
 **Conhecimento arma 38**
 
+[O Básico das Armas - Como funciona um Revólver](https://www.youtube.com/watch?v=8BEoTzjLMN4&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=3) - [[BASE]] <br>
 [VOCÊ SABE REALMENTE USAR UM REVÓLVER?](https://www.youtube.com/watch?v=Lbf1wuqrPlE) <br>
 [Manuseio e tiro com revólver - aprenda o que é importante com um campeão de tiro!](https://www.youtube.com/watch?v=kXQ1xfV2SiU) <br>
 [Manuseio de revolver 38 para vigilantes](https://www.youtube.com/watch?v=-yGcohn98fw) <br>

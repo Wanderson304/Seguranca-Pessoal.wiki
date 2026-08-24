@@ -8,18 +8,20 @@
 6 - [Curso Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 7 - [Curso  APH de Combate / Combat Trauma](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Trad&gs_lcrp=EgZjaHJvbWUqCAgAEEUYJxg7MggIABBFGCcYOzIGCAEQRRg5MgYIAhAFGEAyBggDEEUYPTIGCAQQRRg9MgYIBRBFGD0yBggGEEUYQTIGCAcQRRhB0gEIMTI2MWowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
 
+8 - [Curso Teórico de Espingarda](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
+9 - [Curso Pratico de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
+
 [[Obs:]] Tentar vagas de emprego de vigilante => a R$ 3.000,00 <br>
 [[Obs:]] Se associar em uma escola de tiros e manter a prática
 
-8 - [Curso Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
-9 - [Curso  Proteção Pessoal e Defesa Residencial](https://www.universidadedotiro.com/courses/personal-protection-home-defense/) <br>
-10 - [Curso  Porte Velado – Combate de transporte oculto](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Tradutor&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARAAGAMyCggCEAAYsQMYgAQyCggDEAAYsQMYgAQyCggEEAAYsQMYgAQyCggFEAAYsQMYgAQyBggGEEUYQTIGCAcQBRhA0gEIMTM5OGowajmoAgawAgHxBdGsWj-7NlZP&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
+10 - [Curso Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
+11 - [Curso  Proteção Pessoal e Defesa Residencial](https://www.universidadedotiro.com/courses/personal-protection-home-defense/) <br>
+12 - [Curso  Porte Velado – Combate de transporte oculto](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Tradutor&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARAAGAMyCggCEAAYsQMYgAQyCggDEAAYsQMYgAQyCggEEAAYsQMYgAQyCggFEAAYsQMYgAQyBggGEEUYQTIGCAcQBRhA0gEIMTM5OGowajmoAgawAgHxBdGsWj-7NlZP&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
 
 [[Obs:]] Se associar em uma escola de tiros e manter a prática <br>
 
-11 - [Curso  Teoria do uSo de Espingarda](https://www.google.com/search?q=tradutor&sca_esv=d6e7ab04ea685907&rlz=1C1CHZN_enBR1154BR1154&biw=1920&bih=919&sxsrf=APpeQnvV_TVGX9ZfVFmPJO9gqdYfIRy_Lg%3A1787531289726&ei=GZCLap_1K6my5OUP2t--EQ&ved=0ahUKEwjf5bH8gLiWAxUpGbkGHdqvLwIQ4dUDCBA&uact=5&oq=tradutor&gs_lp=Egxnd3Mtd2l6LXNlcnAiCHRyYWR1dG9yMgQQIxgnMggQABiABBixAzILEAAYgAQYsQMYgwEyCBAAGIAEGLEDMgUQABiABDINEAAYgAQYigUYQxixAzIIEAAYgAQYsQMyCBAAGIAEGLEDMggQABiABBixAzIIEAAYgAQYsQNI8ApQAFjHCXAAeAGQAQCYAXOgAZQGqgEDNS4zuAEDyAEA-AEBmAIIoALWBsICChAAGIAEGIoFGEPCAhAQLhiABBiKBRhDGLEDGIMBwgIQEC4YgAQYigUYQxjHARjRA8ICDhAuGIAEGLEDGMcBGNEDwgINEAAYgAQYFBiHAhixA8ICDhAuGIAEGMcBGK8BGI4FwgIQEAAYgAQYigUYQxixAxiDAZgDAJIHAzMuNaAH_0GyBwMzLjW4B9YGwgcFMi02LjLIBzSACAE&sclient=gws-wiz-serp) <br>
-12 - [Curso  Prático Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
-13 - [Curso  Defesa do lar e Segurança da Familia](https://www.cttbrasil.com.br/curso-de-pistola/defesa-da-familia) <br>
+13 - [Curso  Prático Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
+14 - [Curso  Defesa do lar e Segurança da Familia](https://www.cttbrasil.com.br/curso-de-pistola/defesa-da-familia) <br>
 
 **Avançado Prática arma 38**
 

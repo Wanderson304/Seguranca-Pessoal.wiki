@@ -8,9 +8,6 @@
 6 - [Curso Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 7 - [Curso  APH de Combate / Combat Trauma](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Trad&gs_lcrp=EgZjaHJvbWUqCAgAEEUYJxg7MggIABBFGCcYOzIGCAEQRRg5MgYIAhAFGEAyBggDEEUYPTIGCAQQRRg9MgYIBRBFGD0yBggGEEUYQTIGCAcQRRhB0gEIMTI2MWowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
 
-8 - [Curso Teórico de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
-9 - [Curso Pratico de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
-
 [[Obs:]] Tentar vagas de emprego de vigilante => a R$ 3.000,00 <br>
 [[Obs:]] Se associar em uma escola de tiros e manter a prática
 
@@ -31,6 +28,11 @@
 
 [Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
 [Tático com Pistola I](https://www.cttbrasil.com.br/curso-de-pistola/tatico-com-pistola) <br>
+
+**Avançado Calibre 12**
+
+8 - [Curso Teórico de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
+9 - [Curso Pratico de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
 
 **Escolas**
 

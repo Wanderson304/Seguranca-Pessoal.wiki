@@ -12,6 +12,16 @@ https://www.youtube.com/watch?v=6ioeeFocRs4) <br>
 [Aprenda o Código Q (rádio-comunicação)](https://www.youtube.com/watch?v=OAsp29HQxSI) <br>
 [Treinamento código Q](https://www.youtube.com/watch?v=FV3bNFhXMzw&list=PL7Uua8wBNlXy0viXGaODa9SQ2jGGjslb8) <br>
 
+**Rádios Motorola2**
+
+Obs: aprenda o radio Motorola DEP450 
+
+[Documentação radio Motorola DEP450 ](https://docs.motorolasolutions.com/pt-BR/bundle/74916/page/ece8340f.html) <br>
+[MOTOTRBO R2 Unboxing](https://www.youtube.com/watch?v=bwA8GDaa97A) <br>
+[Como programar um canal DIGITAL e ANALÓGICO em um Rádio MOTOROLA de forma simples](https://www.youtube.com/watch?v=LrKnYRntymk) <br>
+[RADIO MOTOROLA EP450 - Programación](https://www.youtube.com/watch?v=vTYqJn2SgfY&list=PLfLV0gvarlLlcS-Cp1Nbb-DOv4JRlOmsw) <br>
+[RÁDIO MOTOROLA EP450 - ALINHAMENTO E DICAS DE CONFIGURAÇÃO BIP DE TX](https://www.youtube.com/watch?v=np_vLpg-hJw) <br>
+
 **Outros**
 
 [Dicas de configuração de rádio comunicação](https://www.instagram.com/reel/DY-FQtqwQFK/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) <br>

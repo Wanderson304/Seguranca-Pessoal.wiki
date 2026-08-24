@@ -7,6 +7,8 @@ https://www.youtube.com/watch?v=6ioeeFocRs4) <br>
 
 **Código Q**
 
+[APOSTILA CÓDIGO Q](https://www.grupodharma.com.br/img/codigo_q.pdf) - [[BASE]] <br>
+
 [Todos código Q](https://www.youtube.com/shorts/cu6uxPCy6zg) <br>
 [Conheçam o famoso código Q da PM](https://www.youtube.com/watch?v=FQSfKXHUdPE) <br>
 [Código “Q” Conheça todos os 39 Códigos](https://dncursosprofissionalizantes.com/codigo-q-conheca-todos-os-39-codigos/) <br>

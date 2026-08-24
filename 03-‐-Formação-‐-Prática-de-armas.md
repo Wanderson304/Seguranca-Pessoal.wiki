@@ -5,7 +5,8 @@
 
 3 - [Curso de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
 4 - [Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
-5 - [Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
+5.1 - [Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
+5.2 - [Proteção Pessoal e Defesa Residencial](https://www.universidadedotiro.com/courses/personal-protection-home-defense/) <br>
 
 [[Obs:]] Se associar em uma escola de tiros e manter a prática <br>
 

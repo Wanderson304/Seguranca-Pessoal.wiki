@@ -7,6 +7,9 @@
 5 - [Curso Prático de Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
 3 - [Curso Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 
+[Obs:](https://github.com/Wanderson304/Seguran-a-Pessoal/wiki/Obs%3A) Tentar vagas de emprego <br>
+[Obs:](https://github.com/Wanderson304/Seguran-a-Pessoal/wiki/Obs%3A) Se associar em uma escola de tiros e manter a prática
+
 6 - [Curso Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
 7 - [Curso  APH de Combate / Combat Trauma](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Trad&gs_lcrp=EgZjaHJvbWUqCAgAEEUYJxg7MggIABBFGCcYOzIGCAEQRRg5MgYIAhAFGEAyBggDEEUYPTIGCAQQRRg9MgYIBRBFGD0yBggGEEUYQTIGCAcQRRhB0gEIMTI2MWowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
 

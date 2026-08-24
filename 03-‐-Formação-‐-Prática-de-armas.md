@@ -2,10 +2,11 @@
 
 1 - [Curso de tiro - Módulo 1](https://forcasunidas.com.br/#Cursos) <br>
 2 - [Curso de tiro - Módulo 2](https://forcasunidas.com.br/#Cursos) <br>
-
 3 - [Curso de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
 4 - [Manutenção de Armas - Teoria](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
 5 - [Manutenção de Armas - Prático](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
+3 - [Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
+
 6 - [Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
 7 - [APH de Combate / Combat Trauma](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Trad&gs_lcrp=EgZjaHJvbWUqCAgAEEUYJxg7MggIABBFGCcYOzIGCAEQRRg5MgYIAhAFGEAyBggDEEUYPTIGCAQQRRg9MgYIBRBFGD0yBggGEEUYQTIGCAcQRRhB0gEIMTI2MWowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
 

@@ -23,6 +23,7 @@ Status: ❌ ⏳ ✔️
 
 **Conhecimento Pistola**
 
+[O Básico das Armas - Como Funciona uma Pistola](https://www.youtube.com/watch?v=lt6Pt5o_wD0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=6) - [[BASE]] <br>
 [OPERADOR DE PISTOLA - NÍVEL 1](https://www.youtube.com/watch?v=ra0wRq9HUZk&t=5s) <br>
 [A PRIMEIRA VEZ COM UMA ARMA DE FOGO - Curso Operador de Pistola N1](https://www.youtube.com/watch?v=oGF5-D6nk5U) <br>
 [CURSO OPERADOR DE PISTOLA | AULA 01: REGRAS DE SEGURANÇA](https://www.youtube.com/watch?v=nYRj-7n5gsY&list=PLgjZPM3hd0u8EPKHWesJ-MOB9w7i5_E-c) <br>

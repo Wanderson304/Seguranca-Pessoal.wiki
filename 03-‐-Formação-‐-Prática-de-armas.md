@@ -4,7 +4,8 @@
 2 - [Curso de tiro - Módulo 2](https://forcasunidas.com.br/#Cursos) <br>
 
 3 - [Curso de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
-4 - [Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
+4.1 - [Manutenção de Armas - Teoria](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
+4.2 - [Manutenção de Armas - Prático](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
 5 - [Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
 6 - [Proteção Pessoal e Defesa Residencial](https://www.universidadedotiro.com/courses/personal-protection-home-defense/) <br>
 

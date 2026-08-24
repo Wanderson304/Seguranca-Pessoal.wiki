@@ -8,6 +8,7 @@ https://www.youtube.com/watch?v=6ioeeFocRs4) <br>
 **Código Q**
 
 [Todos código Q](https://www.youtube.com/shorts/cu6uxPCy6zg) <br>
+[Conheçam o famoso código Q da PM](https://www.youtube.com/watch?v=FQSfKXHUdPE) <br>
 [Principais Códigos Q](https://www.youtube.com/shorts/FR4kknYnSBQ) <br>
 [Aprenda o Código Q (rádio-comunicação)](https://www.youtube.com/watch?v=OAsp29HQxSI) <br>
 [Treinamento código Q](https://www.youtube.com/watch?v=FV3bNFhXMzw&list=PL7Uua8wBNlXy0viXGaODa9SQ2jGGjslb8) <br>

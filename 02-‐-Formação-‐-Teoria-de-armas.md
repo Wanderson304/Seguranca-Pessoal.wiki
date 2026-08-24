@@ -7,8 +7,8 @@
 [Básico de Armas, munições e tiro](https://www.youtube.com/playlist?list=PLRNEnzNnbBCio2waSDxm6dSHBiWS01edi) <br>
 
 [Curso de Fundamentos do Uso de Armas Curtas](https://www.universidadedotiro.com/courses/curso-basico-de-tiro-de-defesa/) <br>
-[Curso teórico de Pistola Intermediário I (Téorico)](https://www.universidadedotiro.com/courses/curso-pistola-i/) <br>
-[Curso teórico de Pistola Intermediário II (Téorico)](https://www.universidadedotiro.com/courses/intermediate-pistol-ii/) <br>
+[Curso teórico de Pistola Intermediário I](https://www.universidadedotiro.com/courses/curso-pistola-i/) <br>
+[Curso teórico de Pistola Intermediário II](https://www.universidadedotiro.com/courses/intermediate-pistol-ii/) <br>
 
 **Conhecimento arma 38**
 

@@ -1,5 +1,7 @@
 **Formação ‐ Prática de armas**
 
+Status: ❌ ⏳ ✔️
+
 1 - [Curso prático de tiro - Módulo 1](https://forcasunidas.com.br/#Cursos) <br>
 2 - [Curso prático de tiro - Módulo 2](https://forcasunidas.com.br/#Cursos) <br>
 3 - [Curso Formação de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>

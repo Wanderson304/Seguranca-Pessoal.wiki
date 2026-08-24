@@ -4,6 +4,7 @@
 https://www.youtube.com/watch?v=6ioeeFocRs4) <br>
 [CURSO RADIOCOMUNICAÇÃO](https://www.youtube.com/watch?v=ooxbny71jZE) <br>
 [Curso de Código Q e Convencionais](https://hotmart.com/pt-br/marketplace/produtos/curso-de-codigo-q-e-convencionais/Y77899591G) <br>
+[Formação código Q](https://instrutorbrunomoises.com.br/codigo-q/?utm_medium=paid&utm_source=fb&utm_id=52562593240264&utm_content=52598098849464&utm_term=52562602838864&utm_campaign=52562593240264&fbclid=IwY2xjawT5tu9wZG9mBWV4dG4DYWVtATAAYWRpZAAAL9ZzBLMoYnJpZBExckNDSFR6elpQOWJ3bnpudHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5oUVNn4v_5_BUxA1FCIGWtSwyyS-AAd_Q994jAj86IJT20DdeAoU_z7NmTig_aem_PwkoHoVGhzzE6G-tcMj4Ow) - [[BASE]] <br>
 
 **Código Q**
 

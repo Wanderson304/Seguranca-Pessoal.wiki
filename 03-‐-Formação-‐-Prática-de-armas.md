@@ -26,7 +26,7 @@
 **Avançado Prática Pistola**
 
 [Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
-[Tático com Pistola](https://www.cttbrasil.com.br/curso-de-pistola/tatico-com-pistola) <br>
+[Tático com Pistola I](https://www.cttbrasil.com.br/curso-de-pistola/tatico-com-pistola) <br>
 
 **Escolas**
 

@@ -44,6 +44,7 @@ Status: ❌ ⏳ ✔️
 [uzil](https://uzil.com.br/#cursos) <br>
 [CCT Brasil](https://www.cttbrasil.com.br/curso-de-pistola) <br>
 [Acombato](https://www.instagram.com/acombatoficial/reels/) - Cursos avançados para quem é CAC <br>
+[IAT Arthur Carvalho](https://www.instagram.com/iat_arthurcarvalho/?hl=pt-br) - Dicas de taticas de tiro<br>
 
 **Outros**
 

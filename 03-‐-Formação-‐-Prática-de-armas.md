@@ -46,6 +46,12 @@ Status: ❌ ⏳ ✔️
 [Acombato](https://www.instagram.com/acombatoficial/reels/) - Cursos avançados para quem é CAC <br>
 [IAT Arthur Carvalho](https://www.instagram.com/iat_arthurcarvalho/?hl=pt-br) - Dicas de taticas de tiro <br>
 
+**Porte velado**
+
+[Dica de Colders](https://www.instagram.com/reel/DcJ7WXfyM-7/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) <br>
+[]() <br>
+
+
 **Outros**
 
 ????

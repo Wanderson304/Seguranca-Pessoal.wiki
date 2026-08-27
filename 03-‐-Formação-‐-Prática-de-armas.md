@@ -5,6 +5,7 @@ Status: ❌ ⏳ ✔️
 1 - [Curso Prático de Iniciação ao Tiro Esportivo](https://www.clubedetiroops.com/cursos) <br>
 1 - [Curso Prático de tiro N1 - Operador de Pistola](https://www.clubedetiroops.com/cursos) <br>
 2 - [Curso Prático de tiro N2 - Armas Longas e Curtas](https://www.clubedetiroops.com/cursos) <br>
+2 - [Curso Prático de tiro N3 - Tático de pistola com progressão operacional](https://www.clubedetiroops.com/cursos) <br>
 
 3 - [Curso Formação de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
 4 - [Curso Teorico de Manutenção de Armas](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>

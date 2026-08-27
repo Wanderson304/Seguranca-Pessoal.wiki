@@ -11,7 +11,7 @@ Status: ❌ ⏳ ✔️
 4 - [Curso Teorico de Manutenção de Armas](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
 5 - [Curso Prático de Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
 
-[[Obs:]] buscar vaga de vigilante => a R$ 3.000,00 / 12x36 <br>
+[[Obs:]] Buscar vaga de vigilante => a R$ 3.000,00 / 12x36 <br>
 
 6 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
 7 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>

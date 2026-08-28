@@ -10,13 +10,13 @@ Status: ❌ ⏳ ✔️
 3 - [Curso Formação de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
 4 - [Curso Teorico de Manutenção de Armas](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
 5 - [Curso Prático de Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
+8 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
+9 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
 
 [[Obs:]] Buscar vaga de vigilante => a R$ 3.000,00 / 12x36 <br>
 
 6 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
 7 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>
-8 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
-9 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
 10 - [Curso Prático APH Tático](https://www.instagram.com/p/DWkMv3xgH9T/?hl=pt-br) <br>
 
 [[Obs:]] Tentar vagas de emprego de vigilante escolta armada => a R$ 3.500,00 / 12x36 <br>
@@ -27,7 +27,6 @@ Status: ❌ ⏳ ✔️
 12 - [Curso Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
 13 - [Curso  Proteção Pessoal e Defesa Residencial](https://www.clubedetiroops.com/cursos) <br>
 14 - [Curso  Prático Defesa do lar e Segurança da Familia](https://www.cttbrasil.com.br/curso-de-pistola/defesa-da-familia) <br>
-
 
 **Avançado Prática arma 38**
 

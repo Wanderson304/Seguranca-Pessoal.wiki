@@ -12,7 +12,7 @@ Status: ❌ ⏳ ✔️
 [Curso teórico de Pistola Intermediário I](https://www.universidadedotiro.com/courses/curso-pistola-i/) - Por no CV<br>
 [Curso teórico de Pistola Intermediário II](https://www.universidadedotiro.com/courses/intermediate-pistol-ii/) - Por no CV<br>
 
-**Conhecimento arma 38**
+**Conhecimento Revolver 38**
 
 [O Básico das Armas - Como funciona um Revólver](https://www.youtube.com/watch?v=8BEoTzjLMN4&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=3) - [[BASE]] <br>
 [VOCÊ SABE REALMENTE USAR UM REVÓLVER?](https://www.youtube.com/watch?v=Lbf1wuqrPlE) <br>

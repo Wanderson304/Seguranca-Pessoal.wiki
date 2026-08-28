@@ -17,6 +17,7 @@ Status: ❌ ⏳ ✔️
 7 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>
 8 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 9 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
+10 - [Curso Prático APH Tático](https://www.instagram.com/p/DWkMv3xgH9T/?hl=pt-br) - Em observação <br>
 
 [[Obs:]] Tentar vagas de emprego de vigilante escolta armada => a R$ 3.500,00 / 12x36 <br>
 [[Obs:]] Se associar em uma escola de tiros e manter a prática

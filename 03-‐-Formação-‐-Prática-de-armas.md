@@ -16,13 +16,13 @@ Status: ❌ ⏳ ✔️
 6 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
 7 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>
 8 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
-9 - [Curso  APH de Combate / Combat Trauma](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Trad&gs_lcrp=EgZjaHJvbWUqCAgAEEUYJxg7MggIABBFGCcYOzIGCAEQRRg5MgYIAhAFGEAyBggDEEUYPTIGCAQQRRg9MgYIBRBFGD0yBggGEEUYQTIGCAcQRRhB0gEIMTI2MWowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
+9 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/ <br>
 
 [[Obs:]] Tentar vagas de emprego de vigilante escolta armada => a R$ 3.500,00 / 12x36 <br>
 [[Obs:]] Se associar em uma escola de tiros e manter a prática
 
 10 - [Curso  Prático Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
-11 - [Curso  Porte Velado – Combate de transporte oculto](https://www.google.com/search?q=Tradutor&rlz=1C1CHZN_enBR1154BR1154&oq=Tradutor&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARAAGAMyCggCEAAYsQMYgAQyCggDEAAYsQMYgAQyCggEEAAYsQMYgAQyCggFEAAYsQMYgAQyBggGEEUYQTIGCAcQBRhA0gEIMTM5OGowajmoAgawAgHxBdGsWj-7NlZP&sourceid=chrome&source=chrome.ob&ie=UTF-8) <br>
+11 - [Curso  Porte Velado – Combate de transporte oculto](https://www.universidadedotiro.com/courses/porte-velado-concealed-carry-combat/) <br>
 12 - [Curso Aperfeiçoamento em SPP](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-spp/) <br>
 13 - [Curso  Proteção Pessoal e Defesa Residencial](https://www.clubedetiroops.com/cursos) <br>
 14 - [Curso  Prático Defesa do lar e Segurança da Familia](https://www.cttbrasil.com.br/curso-de-pistola/defesa-da-familia) <br>

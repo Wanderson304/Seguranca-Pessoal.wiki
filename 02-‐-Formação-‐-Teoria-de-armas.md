@@ -33,6 +33,7 @@ Status: ❌ ⏳ ✔️
 **Segurança**
 
 [Conceitos básicos para operar uma arma com segurança](https://www.youtube.com/watch?v=hxjhPIdZ_Mc) <br>
+[As 4 Regras de Segurança no Uso das Armas](https://www.youtube.com/watch?v=Ck5lgg-g5og&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=7) - [[BASE]] <br>
 [Passagem do Serviço com o Revólver Cal. 38](https://www.youtube.com/shorts/B_Rr4NNhtZI) <br>
 [Procedimento Básico de Segurança com Pistolas!](https://www.youtube.com/shorts/FalyjEkC9yU) <br>
 

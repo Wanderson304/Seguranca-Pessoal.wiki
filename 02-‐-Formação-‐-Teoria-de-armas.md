@@ -52,11 +52,9 @@ Status: ❌ ⏳ ✔️
 
 [Saiba porque o Porte de Arma para o Vigilante é tão fácil](https://www.youtube.com/watch?v=bolSV4JWVfQ&t=60s) <br>
 
-**Sites e Blogs**
 
-[Diário do atirador](https://www.youtube.com/diariodoatirador) <br>
-[Escola de tiro - Em SP](https://forcasunidas.com.br/#Cursos) <br>
-[Escola de tiro - Em Ribeirão Pires](https://www.cttbrasil.com.br/cursos) <br>
+
+
 
 
 

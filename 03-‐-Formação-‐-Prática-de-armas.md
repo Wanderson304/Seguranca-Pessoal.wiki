@@ -11,7 +11,7 @@ Status: ❌ ⏳ ✔️
 4 - [Curso Teorico de Manutenção de Armas](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
 5 - [Curso Prático de Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
 
-6 - [Curso Prático de Aperfeiçoamento em Escolta Transporte de Valores](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-transporte-de-valores/) <br>
+6 - [Curso Prático de Aperfeiçoamento em Transporte de Valores](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-transporte-de-valores/) <br>
 7 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 8 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
 

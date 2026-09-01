@@ -58,6 +58,7 @@ Status: ❌ ⏳ ✔️
 [As 4 Regras de Segurança no Uso das Armas](https://www.youtube.com/watch?v=Ck5lgg-g5og&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=7) - [[BASE]] <br>
 [Passagem do Serviço com o Revólver Cal. 38](https://www.youtube.com/shorts/B_Rr4NNhtZI) <br>
 [Procedimento Básico de Segurança com Pistolas!](https://www.youtube.com/shorts/FalyjEkC9yU) <br>
+[Como Passar uma Arma para Alguém com Segurança](https://www.youtube.com/watch?v=LoAtUaXnQDY&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=9) - [[BASE]] <br>
 
 **Outros**
 

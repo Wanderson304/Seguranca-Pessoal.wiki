@@ -2,7 +2,7 @@
 
 Status: ❌ ⏳ ✔️
 
-[O Básico de armas](https://www.youtube.com/watch?v=uEKY9b2Von0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx) - Aula 9 - ... <br>
+[O Básico de armas](https://www.youtube.com/watch?v=uEKY9b2Von0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx) - OK <br>
 [O Básico das Armas - Ação Simples, Dupla e Híbrida](https://www.youtube.com/watch?v=jEQQTOpAczI&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=6) - OK <br>
 [Ação Simples, Dupla Ação e Ação Híbrida - Entenda de uma vez!](https://www.youtube.com/watch?v=rdP6kGZzIeM&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=8) - OK <br>
 [Entenda a classificação das armas de fogo!](https://www.youtube.com/watch?v=19xnz-hJ-_s) <br>

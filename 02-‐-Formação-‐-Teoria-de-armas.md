@@ -22,6 +22,7 @@ Status: ❌ ⏳ ✔️
 [O Básico das Armas - Como funciona um Revólver](https://www.youtube.com/watch?v=8BEoTzjLMN4&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=3) - [[BASE]] <br>
 [VOCÊ SABE REALMENTE USAR UM REVÓLVER?](https://www.youtube.com/watch?v=Lbf1wuqrPlE) <br>
 [Manuseio e tiro com revólver - aprenda o que é importante com um campeão de tiro!](https://www.youtube.com/watch?v=kXQ1xfV2SiU) <br>
+[VOCÊ SABE REALMENTE USAR UM REVÓLVER?](https://www.youtube.com/watch?v=Lbf1wuqrPlE&t=18s) <br>
 [Manuseio de revolver 38 para vigilantes](https://www.youtube.com/watch?v=-yGcohn98fw) <br>
 [NOÇÕES BÁSICAS DO REVÓLVER CALIBRE 38 - Parte 1](https://www.youtube.com/watch?v=HLfGU96z4LY) <br>
 [NOÇÕES BÁSICAS DO REVÓLVER CALIBRE 38 - Parte 2](https://www.youtube.com/watch?v=5yVhIHc-viY) <br>

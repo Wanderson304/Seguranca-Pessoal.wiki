@@ -10,7 +10,7 @@ Status: ❌ ⏳ ✔️
 [G2C .38 TPC: A mais vendida do mundo?](https://www.youtube.com/watch?v=B-2U1GaS8oY) - OK <br>
 [Formação Básica em Armas, munições e tiro](https://www.youtube.com/playlist?list=PLRNEnzNnbBCio2waSDxm6dSHBiWS01edi) - [[BASE]] - ... <br>
 
-[Curso de Fundamentos do Uso de Armas Curtas](https://www.universidadedotiro.com/courses/curso-basico-de-tiro-de-defesa/) - Por no CV<br>
+[Curso teórico de Fundamentos do Uso de Armas Curtas](https://www.universidadedotiro.com/courses/curso-basico-de-tiro-de-defesa/) - Por no CV<br>
 [Curso teórico de Pistola Intermediário I](https://www.universidadedotiro.com/courses/curso-pistola-i/) - Por no CV<br>
 [Curso teórico de Pistola Intermediário II](https://www.universidadedotiro.com/courses/intermediate-pistol-ii/) - Por no CV<br>
 

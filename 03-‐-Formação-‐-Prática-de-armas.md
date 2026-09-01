@@ -20,7 +20,7 @@ Status: ❌ ⏳ ✔️
 
 09 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
 10 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>
-11 - [Curso Prático APH Tático](https://www.instagram.com/p/DWkMv3xgH9T/?hl=pt-br) <br>
+11 - [Curso Prático APH Tático](https://www.instagram.com/p/DWkMv3xgH9T/?hl=pt-br) - [[Verificar um curso presencial]] <br>
 
 [[Obs:]] Tentar vagas de emprego de vigilante escolta armada  => a R$ 3.500,00 / 12x36 <br>
 

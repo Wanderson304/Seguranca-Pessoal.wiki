@@ -14,6 +14,8 @@ Obs: habilidade em luta corpo a corpo
 [Dicas e curso de Box](https://www.instagram.com/rafaa.coach/?g=5) <br>
 [Dicas de Box de rua](https://www.instagram.com/petersboxteam/) <br>
 
+[Dicas de ataque e contra a ataque em BOX](https://www.instagram.com/reel/DcuSKy9tzii/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) 
+
 **Jiu Jitsu**
 
 ????

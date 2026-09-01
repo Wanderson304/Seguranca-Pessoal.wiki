@@ -18,6 +18,7 @@ Status: ❌ ⏳ ✔️
 
 [[Obs:]] Dominar o uso pois é a base <br>
 
+[Animação como funciona um revolver](https://www.youtube.com/watch?v=1s4plUZGj4w) <br>
 [O Básico das Armas - Como funciona um Revólver](https://www.youtube.com/watch?v=8BEoTzjLMN4&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=3) - [[BASE]] <br>
 [VOCÊ SABE REALMENTE USAR UM REVÓLVER?](https://www.youtube.com/watch?v=Lbf1wuqrPlE) <br>
 [Manuseio e tiro com revólver - aprenda o que é importante com um campeão de tiro!](https://www.youtube.com/watch?v=kXQ1xfV2SiU) <br>
@@ -29,6 +30,7 @@ Status: ❌ ⏳ ✔️
 
 [[Obs:]] Domine uma pistola com recurso de Dupla Ação <br>
 
+[Animação como funciona uma Pistola ano 1911](https://www.youtube.com/watch?v=auZ9B1GfKZU) <br>
 [O Básico das Armas - Como Funciona uma Pistola](https://www.youtube.com/watch?v=lt6Pt5o_wD0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=6) - [[BASE]] <br>
 [O Básico das Armas - Ação Simples, Dupla e Híbrida](https://www.youtube.com/watch?v=jEQQTOpAczI&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=6) - OK <br>
 [OPERADOR DE PISTOLA - NÍVEL 1](https://www.youtube.com/watch?v=ra0wRq9HUZk&t=5s) <br>

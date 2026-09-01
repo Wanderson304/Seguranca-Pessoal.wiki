@@ -33,7 +33,13 @@ Status: ❌ ⏳ ✔️
 
 **Conhecimento Espingarda  Calibre 12**
 
+[[Obs:]] Dominar o modelo CBC Pump Military 3.0
+
 [TOP 5 - Espingardas Calibre 12 hoje no Brasil! Qual é melhor?](https://www.youtube.com/watch?v=eXPBbhxBSfM) <br>
+[Review Espingarda Military 3.0 14" - Melhorou alguma coisa?](https://www.youtube.com/watch?v=7v1ficz-25g) <br>
+[Espingardas CBC Pump Military 3.0 cal 12ga](https://www.youtube.com/watch?v=7UVS8ueRXLU) <br>
+[Espingarda 12 Gauge CBC Military 3.0 - MANEJO E MANUSEIO](https://www.youtube.com/watch?v=QF2IZyuMb4k) <br>
+
 []() <br>
 []() <br>
 []() <br>

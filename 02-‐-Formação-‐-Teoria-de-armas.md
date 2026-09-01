@@ -16,7 +16,7 @@ Status: ❌ ⏳ ✔️
 
 **Conhecimento Revolver 38**
 
-[[Obs:]] Domine uma arma com recurso de Dupla Ação <br>
+[[Obs:]] Dominar o uso pois é a base <br>
 
 [O Básico das Armas - Como funciona um Revólver](https://www.youtube.com/watch?v=8BEoTzjLMN4&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=3) - [[BASE]] <br>
 [VOCÊ SABE REALMENTE USAR UM REVÓLVER?](https://www.youtube.com/watch?v=Lbf1wuqrPlE) <br>
@@ -26,6 +26,8 @@ Status: ❌ ⏳ ✔️
 [NOÇÕES BÁSICAS DO REVÓLVER CALIBRE 38 - Parte 2](https://www.youtube.com/watch?v=5yVhIHc-viY) <br>
 
 **Conhecimento Pistola**
+
+[[Obs:]] Domine uma pistola com recurso de Dupla Ação <br>
 
 [O Básico das Armas - Como Funciona uma Pistola](https://www.youtube.com/watch?v=lt6Pt5o_wD0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=6) - [[BASE]] <br>
 [O Básico das Armas - Ação Simples, Dupla e Híbrida](https://www.youtube.com/watch?v=jEQQTOpAczI&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=6) - OK <br>

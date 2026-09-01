@@ -10,15 +10,17 @@ Status: ❌ ⏳ ✔️
 3 - [Curso Formação de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
 4 - [Curso Teorico de Manutenção de Armas](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
 5 - [Curso Prático de Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
-8 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
-9 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
+
+6 - [Curso Prático de Aperfeiçoamento em Escolta Transporte de Valores](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-transporte-de-valores/) <br>
+7 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
+8 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
 
 [[Obs:]] Tentar vagas de emprego de vigilante escolta armada => a R$ 3.500,00 / 12x36 <br>
 [[Obs:]] Se associar em uma escola de tiros e manter a prática
 
-6 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
-7 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>
-10 - [Curso Prático APH Tático](https://www.instagram.com/p/DWkMv3xgH9T/?hl=pt-br) <br>
+9 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
+10 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>
+11 - [Curso Prático APH Tático](https://www.instagram.com/p/DWkMv3xgH9T/?hl=pt-br) <br>
 
 10 - [Curso  Prático Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
 11 - [Curso  Porte Velado – Combate de transporte oculto](https://www.universidadedotiro.com/courses/porte-velado-concealed-carry-combat/) <br>

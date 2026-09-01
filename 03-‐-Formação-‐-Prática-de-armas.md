@@ -9,7 +9,7 @@ Status: ❌ ⏳ ✔️
 
 3 - [Curso Formação de vigilante](https://www.provig.com.br/pt-br/cursos/formacao-de-vigilantes/) <br>
 4 - [Curso Teorico de Manutenção de Armas](https://www.universidadedotiro.com/courses/manutencao-basica-de-armas-curtas/) <br>
-5 - [Curso Prático de Manutenção de Armas (Revólver Cal. 38, Pistola Label Taurus e Espingarda calibre 12](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
+5 - [Curso Prático de Manutenção de Armas](https://www.provig.com.br/pt-br/cursos/manutencao-de-armas/) <br>
 8 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 9 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
 

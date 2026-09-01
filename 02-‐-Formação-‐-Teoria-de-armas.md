@@ -35,17 +35,17 @@ Status: ❌ ⏳ ✔️
 
 [[Obs:]] Dominar o modelo CBC Pump Military 3.0
 
+[Como funciona uma espingarda](https://www.youtube.com/watch?v=21uh28Z77Xg) - [[BASE]] <br>
 [TOP 5 - Espingardas Calibre 12 hoje no Brasil! Qual é melhor?](https://www.youtube.com/watch?v=eXPBbhxBSfM) <br>
 [Review Espingarda Military 3.0 14" - Melhorou alguma coisa?](https://www.youtube.com/watch?v=7v1ficz-25g) <br>
+[QUAL CALIBRE 12 É A MELHOR ? SEMI AUTO X PUMP](https://www.youtube.com/watch?v=fEZyvIjvqIo) <br>
 [Espingardas CBC Pump Military 3.0 cal 12ga](https://www.youtube.com/watch?v=7UVS8ueRXLU) <br>
 [Espingarda 12 Gauge CBC Military 3.0 - MANEJO E MANUSEIO](https://www.youtube.com/watch?v=QF2IZyuMb4k) <br>
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[CBC Military 3.0: Como Manusear Espingarda Pump do Jeito Certo](https://www.youtube.com/watch?v=CJy-22xx5mQ) <br>
+[Desmuniciando a calibre 12!! Você está fazendo corretamente](https://www.youtube.com/watch?v=u0Ho4xUN7iM) <br>
+[Espingarda Calibre 12: operando e atirando!](https://www.youtube.com/watch?v=XjC7Qf3E4N8) <br>
+[Recarga tática na Espingarda calibre 12](https://www.youtube.com/shorts/xxOujqdoNsk) <br>
 
 **Segurança**
 

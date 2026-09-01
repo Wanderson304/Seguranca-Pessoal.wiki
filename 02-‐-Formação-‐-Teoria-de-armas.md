@@ -43,6 +43,7 @@ Status: ❌ ⏳ ✔️
 
 [Animação como funciona uma espingarda calibre 12](https://www.youtube.com/watch?v=9itbuBE2sq0) <br>
 [Como funciona uma espingarda](https://www.youtube.com/watch?v=21uh28Z77Xg) - [[BASE]] <br>
+[Todos os tipos de ESPINGARDAS: Explicação](https://www.youtube.com/watch?v=eKmVcibBYmQ) - [[BASE]] <br>
 [TOP 5 - Espingardas Calibre 12 hoje no Brasil! Qual é melhor?](https://www.youtube.com/watch?v=eXPBbhxBSfM) <br>
 [Review Espingarda Military 3.0 14" - Melhorou alguma coisa?](https://www.youtube.com/watch?v=7v1ficz-25g) <br>
 [QUAL CALIBRE 12 É A MELHOR ? SEMI AUTO X PUMP](https://www.youtube.com/watch?v=fEZyvIjvqIo) <br>

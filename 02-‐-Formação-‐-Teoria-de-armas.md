@@ -31,6 +31,16 @@ Status: ❌ ⏳ ✔️
 [A PRIMEIRA VEZ COM UMA ARMA DE FOGO - Curso Operador de Pistola N1](https://www.youtube.com/watch?v=oGF5-D6nk5U) <br>
 [CURSO OPERADOR DE PISTOLA | AULA 01: REGRAS DE SEGURANÇA](https://www.youtube.com/watch?v=nYRj-7n5gsY&list=PLgjZPM3hd0u8EPKHWesJ-MOB9w7i5_E-c) <br>
 
+**Conhecimento Espingarda  Calibre 12**
+
+[TOP 5 - Espingardas Calibre 12 hoje no Brasil! Qual é melhor?](https://www.youtube.com/watch?v=eXPBbhxBSfM) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 **Segurança**
 
 [Conceitos básicos para operar uma arma com segurança](https://www.youtube.com/watch?v=hxjhPIdZ_Mc) <br>

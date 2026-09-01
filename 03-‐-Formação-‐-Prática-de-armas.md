@@ -15,12 +15,14 @@ Status: ❌ ⏳ ✔️
 7 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
 8 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
 
-[[Obs:]] Tentar vagas de emprego de vigilante escolta armada => a R$ 3.500,00 / 12x36 <br>
+[[Obs:]] Tentar vagas de emprego de vigilante  => a R$ 3.200,00 / 12x36 <br>
 [[Obs:]] Se associar em uma escola de tiros e manter a prática
 
 9 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
 10 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>
 11 - [Curso Prático APH Tático](https://www.instagram.com/p/DWkMv3xgH9T/?hl=pt-br) <br>
+
+[[Obs:]] Tentar vagas de emprego de vigilante escolta armada  => a R$ 3.500,00 / 12x36 <br>
 
 10 - [Curso  Prático Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
 11 - [Curso  Porte Velado – Combate de transporte oculto](https://www.universidadedotiro.com/courses/porte-velado-concealed-carry-combat/) <br>

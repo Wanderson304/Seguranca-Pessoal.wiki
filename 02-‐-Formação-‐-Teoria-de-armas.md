@@ -26,6 +26,7 @@ Status: ❌ ⏳ ✔️
 [Manuseio de revolver 38 para vigilantes](https://www.youtube.com/watch?v=-yGcohn98fw) <br>
 [NOÇÕES BÁSICAS DO REVÓLVER CALIBRE 38 - Parte 1](https://www.youtube.com/watch?v=HLfGU96z4LY) <br>
 [NOÇÕES BÁSICAS DO REVÓLVER CALIBRE 38 - Parte 2](https://www.youtube.com/watch?v=5yVhIHc-viY) <br>
+[Como retirar a munição da câmara do armamento](https://www.instagram.com/reel/DbRCYv7xUY4/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) - [[BASE]] 
 
 **Conhecimento Pistola**
 
@@ -37,6 +38,7 @@ Status: ❌ ⏳ ✔️
 [OPERADOR DE PISTOLA - NÍVEL 1](https://www.youtube.com/watch?v=ra0wRq9HUZk&t=5s) <br>
 [A PRIMEIRA VEZ COM UMA ARMA DE FOGO - Curso Operador de Pistola N1](https://www.youtube.com/watch?v=oGF5-D6nk5U) <br>
 [CURSO OPERADOR DE PISTOLA | AULA 01: REGRAS DE SEGURANÇA](https://www.youtube.com/watch?v=nYRj-7n5gsY&list=PLgjZPM3hd0u8EPKHWesJ-MOB9w7i5_E-c) <br>
+[Como retirar a munição da câmara do armamento](https://www.instagram.com/reel/Dcd0h-ByM3-/?hl=pt-br) - [[BASE]] 
 
 **Conhecimento Espingarda  Calibre 12**
 

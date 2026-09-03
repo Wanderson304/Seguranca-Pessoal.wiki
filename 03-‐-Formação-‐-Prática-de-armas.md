@@ -21,7 +21,7 @@ Status: ❌ ⏳ ✔️
 09 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>
 10 - [Curso Prático Operador de Espingarda Calibre 12](https://www.cttbrasil.com.br/operador-de-calibre-12) <br>
 
-[[Obs:]] Tentar vagas de emprego de Transporte de Valores => a R$ 3.500,00 / 12x36 <br>
+[[Obs:]] Tentar vagas de emprego de Transporte de Valores => a R$ 4.400,00 / 12x36 <br>
 
 10 - [Curso  Prático Operador de Pistola](https://www.cttbrasil.com.br/curso-de-pistola/operador-de-pistola) <br>
 11 - [Curso  Porte Velado – Combate de transporte oculto](https://www.universidadedotiro.com/courses/porte-velado-concealed-carry-combat/) <br>

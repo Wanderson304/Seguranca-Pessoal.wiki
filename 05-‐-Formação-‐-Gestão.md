@@ -7,5 +7,5 @@
 4 - [Curso  Mesa de operações e controle operacional](https://cursos.ibragesp.com.br/loja/catalogo/mesa-de-operacoes-e-centro-de-controle-operacional_104/) <br>
 
 1 - [Pós-graduação em Inteligência e Sistemas de Segurança eletrônica](https://experteducacional.com.br/pos-graduacao-inteligencia-sistemas-de-seguranca-consultoria-ead/) - [[BASE]] <br>
-2 - [Pós-graduação em Gestão de Segurança Pública e Privada](https://www.fasuleducacional.edu.br/posgraduacao/curso/gestao-de-seguranca-publica-e-privada) - [[BASE]] <br> 
+2 - [Pós-graduação em Gestão de Segurança Privada](https://cursos.ibragesp.com.br/loja/catalogo/mba-executivo-em-gestao-de-seguranca-privada-com-enfase-em-gestao-de-contratos_367/?fbclid=IwVERDUAUGbEJwZG9mBWV4dG4DYWVtAjEwAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHjSVwex4WrhVAvKHqBTho34lujXAdlMCWgMFr-fMQDqxgPXVRJO-T7K8B1Fu_aem__RprfWY_F0o5JpL4MAl61Q) - [[BASE]] <br> 
 

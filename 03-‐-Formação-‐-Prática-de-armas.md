@@ -16,6 +16,7 @@ Status: ❌ ⏳ ✔️
 8 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
 
 [[Obs:]] Tentar vagas de emprego de vigilante  => a R$ 3.200,00 / 12x36 <br>
+[[Obs:]] Tentar vagas de emprego de Transporte de Valores => a R$ 4.400,00 / 12x36 <br>
 [[Obs:]] Se associar em uma escola de tiros e manter a prática
 
 09 - [Curso Teórico Operador de Espingarda Calibre 12](https://www.universidadedotiro.com/courses/shotgun-i/) <br>

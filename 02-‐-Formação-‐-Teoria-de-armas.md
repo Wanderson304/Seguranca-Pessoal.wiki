@@ -2,13 +2,13 @@
 
 Status: ❌ ⏳ ✔️
 
-[O Básico de armas](https://www.youtube.com/watch?v=uEKY9b2Von0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx) - OK <br>
-[O Básico das Armas - Ação Simples, Dupla e Híbrida](https://www.youtube.com/watch?v=jEQQTOpAczI&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=6) - OK <br>
-[Ação Simples, Dupla Ação e Ação Híbrida - Entenda de uma vez!](https://www.youtube.com/watch?v=rdP6kGZzIeM&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=8) - OK <br>
-[Entenda a classificação das armas de fogo!](https://www.youtube.com/watch?v=19xnz-hJ-_s) - OK <br>
-[APRENDENDO SOBRE ARMAMENTO E TIRO DE FORMA ON-LINE](https://www.youtube.com/watch?v=R9iZlRhCnUg) - OK <br>
-[G2C .38 TPC: A mais vendida do mundo?](https://www.youtube.com/watch?v=B-2U1GaS8oY) - OK <br>
-[Formação Básica em Armas, munições e tiro](https://www.youtube.com/playlist?list=PLRNEnzNnbBCio2waSDxm6dSHBiWS01edi) - [[BASE]] - Aula 02 - 16:00 <br>
+[O Básico de armas](https://www.youtube.com/watch?v=uEKY9b2Von0&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx) - ✔️ <br>
+[O Básico das Armas - Ação Simples, Dupla e Híbrida](https://www.youtube.com/watch?v=jEQQTOpAczI&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=6) - ✔️ <br>
+[Ação Simples, Dupla Ação e Ação Híbrida - Entenda de uma vez!](https://www.youtube.com/watch?v=rdP6kGZzIeM&list=PLbmN4ySBOW8i4O6vjaWgfPpJf9vhbVHCx&index=8) - ✔️ <br>
+[Entenda a classificação das armas de fogo!](https://www.youtube.com/watch?v=19xnz-hJ-_s) - ✔️ <br>
+[APRENDENDO SOBRE ARMAMENTO E TIRO DE FORMA ON-LINE](https://www.youtube.com/watch?v=R9iZlRhCnUg) - ✔️ <br>
+[G2C .38 TPC: A mais vendida do mundo?](https://www.youtube.com/watch?v=B-2U1GaS8oY) - ✔️ <br>
+[Formação Básica em Armas, munições e tiro](https://www.youtube.com/playlist?list=PLRNEnzNnbBCio2waSDxm6dSHBiWS01edi) - [[BASE]] - Aula 03 - ... <br>
 
 [Curso teórico de Fundamentos do Uso de Armas Curtas](https://www.universidadedotiro.com/courses/curso-basico-de-tiro-de-defesa/) - Por no CV<br>
 [Curso teórico de Pistola Intermediário I](https://www.universidadedotiro.com/courses/curso-pistola-i/) - Por no CV<br>

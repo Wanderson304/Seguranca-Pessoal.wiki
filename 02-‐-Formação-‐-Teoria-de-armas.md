@@ -62,6 +62,7 @@ Status: ❌ ⏳ ✔️
 [Recarga tática na Espingarda calibre 12](https://www.youtube.com/shorts/xxOujqdoNsk) <br>
 [A melhor espingarda calibre 12 para defesa? Review completo + disparos](https://www.youtube.com/watch?v=Oam9uqT7FLc) <br>
 [Aprendendendo a operar uma espingarda calibre 12](https://www.youtube.com/watch?v=t3ITlW3ddhw) <br>
+[COMO DESMUNICIAR CALIBRE 12 DA FORMA CORRETA](https://www.youtube.com/watch?v=tBPeyuwshlE) - [[BASE]] <br>
 
 **Segurança**
 

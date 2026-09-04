@@ -37,3 +37,34 @@ Obs: aprenda o radio Motorola DEP450
 **Sites e Blogs**
 
 [Nossa estação](https://www.instagram.com/nossa_estacao/) <br>
+
+**Anotações**
+
+Todos os códigos:
+
+QAP: é na escuta <br>
+QSL: é entendido <br>
+TKS: é Obrigado <br>
+QTH: é local exato <br>
+QRU: Tem novidade ou ocorrência <br>
+QTI: a caminho ou em deslocamento v
+QTA: cancela a mensagem anterior <br>
+QRV: a suas ordens <br>
+QRA: nome do operador <br>
+QRT: parar de transmitir <br>
+QTR: hora exata <br>
+QRR: apoio ou socorro imediato <br>
+
+QRZ: Quem está chamando? <br>
+QRM: Interferência provocada por outras estações ou pessoas. <br>
+QRN: Interferência natural (estática, ruído ou tempestades). <br>
+QRL: Estou ocupado / A frequência está ocupada. <br>
+QSY: Mudar de frequência ou canal. <br>
+QSO: Estabelecer comunicação / Conversa direta entre duas estações. <br>
+QSM: Devo repetir a última mensagem enviada? <br>
+QTC: Tenho mensagens a transmitir. <br>
+QRK: Qual a legibilidade (clareza) dos sinais? <br>
+QSA: Qual a intensidade dos meus sinais? (geralmente de 1 a 5) <br>
+QSJ: Dinheiro, pagamento ou fundos. <br>
+QRD: Informações sobre deslocamento ou retorno. <br>
+QTO: Sanitário ou banheiro. <br>

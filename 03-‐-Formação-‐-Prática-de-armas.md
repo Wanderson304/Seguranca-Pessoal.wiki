@@ -13,8 +13,8 @@ Status: ❌ ⏳ ✔️
 
 6 - [Curso Prático de Aperfeiçoamento em Transporte de Valores](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-transporte-de-valores/) <br>
 7 - [Curso Prático de Aperfeiçoamento em Escolta Armada](https://www.provig.com.br/pt-br/cursos/aperfeicoamento-em-escolta-armada/) <br>
-8 - [Curso  APH de Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
-9 - [Curso Atendimento Tático de Emergência a Vítimas (TECC)](https://controledehemorragias.com.br/mtecc/?utm_medium=paid&utm_source=fb&utm_id=120250606905110690&utm_content=120250606905100690&utm_term=120250606905120690&utm_campaign=120250606905110690&fbclid=IwY2xjawUKHEpwZG9mBWV4dG4DYWVtATAAYWRpZAGrN0o2if2Cc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrXuzXvGoqX6g6itYv343KAVPv0gLu2-ZNXlAxPI_5LxRblBnEtfjJrnmR4e_aem_LIfWuM-mTgyHUJgeS37HNg) <br>
+8 - [Curso  APH Tático Combate / Combat Trauma](https://www.universidadedotiro.com/courses/aph-de-combate-atendimento-pre-hospitalar/) <br>
+9 - [Curso  APH Tático Combate / Controle de Hemorragia (TECC)](https://controledehemorragias.com.br/mtecc/?utm_medium=paid&utm_source=fb&utm_id=120250606905110690&utm_content=120250606905100690&utm_term=120250606905120690&utm_campaign=120250606905110690&fbclid=IwY2xjawUKHEpwZG9mBWV4dG4DYWVtATAAYWRpZAGrN0o2if2Cc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrXuzXvGoqX6g6itYv343KAVPv0gLu2-ZNXlAxPI_5LxRblBnEtfjJrnmR4e_aem_LIfWuM-mTgyHUJgeS37HNg) <br>
 
 [[Obs:]] Tentar vagas de emprego de vigilante  => a R$ 3.200,00 / 12x36 <br>
 [[Obs:]] Tentar vagas de emprego de Transporte de Valores => a R$ 4.400,00 / 12x36 <br>

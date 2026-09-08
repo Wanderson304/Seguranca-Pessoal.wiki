@@ -7,6 +7,7 @@ Obs: habilidade em luta corpo a corpo
 01 - [CURSO DE DEFESA PESSOAL](https://www.youtube.com/playlist?list=PL629VQk33wVr_VeQNeXMY05RXVkAIeoSt) <br>
 02 - [DEFESA PESSOAL - JUDÔ E JIU-JITSU](https://www.youtube.com/playlist?list=PLkz8HEhIvt4Xa_GlSAnIHKt-CY8zyGq3g) <br>
 03 - [Curso defesa pessoal kravmaga - Presencial](https://www.instagram.com/kravmagamaua/) <br>
+04 - [Formação em Combate](https://stormblade.pages.net.br/streamingcombatoficial?fbclid=PAaWdyZAUMa8BwZG9mBGV4dG4DYWVtATAAYWRpZAGrOgawlEBYc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnxNSPtneQsZF9xlCWljWwxQgeReHjagROxqVBGztgKHbnpYFv7ZsaNjEq5KU_aem_3VSbWdUCuoYQ8MiYqGjaew&utm_medium=paid&utm_source=ig&utm_id=120253615320160712&utm_content=120253615320210712&utm_term=120253615320150712&utm_campaign=120253615320160712) - varias modalidades <br>
 
 **BOX**
 

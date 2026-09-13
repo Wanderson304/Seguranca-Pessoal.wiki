@@ -11,6 +11,7 @@ Obs: habilidade em luta corpo a corpo
 
 **BOX**
 
+[Como TREINAR BOXE em casa](https://www.youtube.com/playlist?list=PLMV20-Vw0tTyUSzUh26z1-vWHP_e2X62x) - [[BASE]] - ... <br>
 [Curso Box](https://boxeclassoneapp.lovable.app/) - [[BASE]] <br>
 [Curso de Box presencial](https://www.instagram.com/uniaomarcial/) - [[BASE]] <br>
 [Dicas e curso de Box](https://www.instagram.com/rafaa.coach/?g=5) <br>
